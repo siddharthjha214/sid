@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="1000" height="1000">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;display=swap');
+      .text {
+        font-family: 'Bebas Neue', 'Arial Black', sans-serif;
+        font-size: 85px;
+        font-weight: bold;
+        fill: #1a1a1a;
+        letter-spacing: -2px;
+      }
+    </style>
+  </defs>
+
+  <!-- Neo-brutalist solid shadow (tilted Left) -->
+  <rect x="50" y="50" width="100" height="100" fill="#1a1a1a" transform="rotate(-6 100 100)" />
+  
+  <!-- Main yellow box (tilted Right) -->
+  <rect x="50" y="50" width="100" height="100" fill="#ffc107" stroke="#1a1a1a" stroke-width="6" transform="rotate(3 100 100)" />
+  
+  <!-- SJ Text inside the box (Matching tilt) -->
+  <text x="100" y="132" class="text" text-anchor="middle" transform="rotate(3 100 100)">SJ</text>
+</svg>
